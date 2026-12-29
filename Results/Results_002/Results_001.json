@@ -1,0 +1,14 @@
+{
+    "rows_raw": 1460,
+    "rows": 1456,
+    "columns": 79,
+    "removed_large": 4,
+    "missing_columns": 19,
+    "remaining_columns": 6,
+    "remaining_values": 278,
+    "duplicates": 0,
+    "target_min": 34.9,
+    "target_max": 625.0,
+    "year_min": 2006,
+    "year_max": 2010
+}

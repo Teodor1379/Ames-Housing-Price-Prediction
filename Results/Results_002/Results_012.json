@@ -1,0 +1,37 @@
+{
+    "feature": "OverallQual",
+    "kind": "numeric",
+    "rule": 6.499999992397506,
+    "samples": 1237,
+    "price": 166.79844927361637,
+    "left": {
+        "feature": "TotalSF",
+        "kind": "numeric",
+        "rule": 2044.999760299805,
+        "samples": 769,
+        "price": 134.83032699425706,
+        "left": {
+            "samples": 311,
+            "price": 108.97972727085978
+        },
+        "right": {
+            "samples": 458,
+            "price": 155.79705761572018
+        }
+    },
+    "right": {
+        "feature": "TotalSF",
+        "kind": "numeric",
+        "rule": 3001.498962739595,
+        "samples": 468,
+        "price": 236.60693953194928,
+        "left": {
+            "samples": 233,
+            "price": 191.80040365733427
+        },
+        "right": {
+            "samples": 235,
+            "price": 291.35968346794766
+        }
+    }
+}
